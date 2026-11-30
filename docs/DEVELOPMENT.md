@@ -81,3 +81,7 @@
 
 ## Production tag
 - `production` identifies the production release. Moving or pushing it may trigger deployment if Dokploy is configured to watch it; verify the commit and obtain authorization before changing the tag.
+
+## Mobile polish
+- Give the footer artwork and invitation separate space on small screens to preserve readability.
+- Use compositor-friendly Web Animations for staggered reveals, fading large artwork without moving it to reduce mobile rendering work. Focus and reduced-motion preferences still reveal content immediately.
