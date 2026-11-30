@@ -78,3 +78,6 @@
 ## Repository readiness
 - Added a one-minute browser cooldown after confirmed submissions. This is a convenience measure, not a security boundary; server-side rate limiting remains necessary.
 - Updated agent guidance and added setup documentation.
+
+## Production tag
+- `production` identifies the production release. Moving or pushing it may trigger deployment if Dokploy is configured to watch it; verify the commit and obtain authorization before changing the tag.
